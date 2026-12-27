@@ -1,0 +1,91 @@
+:root{color:#281635;background:#fdfaf5;font:16px/1.5 system-ui,sans-serif;--accent:#6430aa;--line:#e8dfed}
+*{box-sizing:border-box}body{margin:0}body[data-page=pos]{--accent:#096d9a}
+header{display:flex;align-items:center;gap:1.1rem;padding:1rem max(1rem,calc((100vw - 1200px)/2));border-bottom:1px solid var(--line);background:white;flex-wrap:wrap}
+header #account{margin-left:auto;display:flex;gap:.7rem;align-items:center;flex-wrap:wrap}.brand{font-size:1.4rem;font-weight:800;color:#35154a;text-decoration:none}
+a{color:var(--accent)}main,#notice{max-width:1250px;margin:auto;padding:0 1rem}main{padding-bottom:3rem}#notice:not(:empty){padding-top:.7rem;font-weight:600}
+h1{font-size:clamp(1.65rem,4vw,2.5rem);line-height:1.15}h2{font-size:1.22rem;margin-top:0}h3{margin:.3rem 0}p{margin:.5rem 0 1rem}
+.panel,.product{background:white;border:1px solid var(--line);border-radius:15px;padding:1.1rem;margin-bottom:1rem;min-width:0;overflow-wrap:anywhere}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,245px),1fr));gap:1rem}.split{display:grid;grid-template-columns:minmax(0,2fr) minmax(280px,1fr);gap:1rem}
+.row,nav{display:flex;gap:.6rem;align-items:center;flex-wrap:wrap}nav{margin:1rem 0}.between{justify-content:space-between}.muted{color:#65576c}
+button,.button{font:inherit;padding:.55rem .85rem;border:1px solid var(--accent);border-radius:9px;background:var(--accent);color:white;cursor:pointer;text-decoration:none;display:inline-block}
+button.secondary,.button.secondary{background:white;color:var(--accent)}button:disabled{opacity:.5;cursor:default}button[aria-current=true]{box-shadow:0 0 0 2px white,0 0 0 4px var(--accent)}
+:focus-visible{outline:3px solid #1568ba;outline-offset:3px}form{display:grid;gap:.65rem;margin:.55rem 0}label{display:grid;gap:.2rem;font-weight:600}input,select,textarea{min-width:0;width:100%;font:inherit;padding:.55rem;border:1px solid #b9adbf;border-radius:8px;background:white;color:inherit}
+input[type=checkbox]{width:auto}.check{display:flex;align-items:center;gap:.5rem}.line{padding:.6rem 0;border-bottom:1px solid var(--line)}.pill{color:#4c2675;background:#f1e8fb;border-radius:99px;padding:.2rem .6rem;font-size:.85rem;font-weight:650}
+.product .art{font-size:2.7rem;background:#f7effb;border-radius:10px;text-align:center;padding:.55rem}.product .button{margin-top:.5rem}.qty{width:5.5rem}.narrow{max-width:520px}.receipt{max-width:520px}
+@media(max-width:760px){.split{grid-template-columns:1fr}header #account{margin-left:0}header{gap:.65rem}.product .art{font-size:2rem}nav button{flex:auto}}
+@media print{body.printing *{visibility:hidden}body.printing .receipt,body.printing .receipt *{visibility:visible}body.printing .receipt{position:absolute;inset:0 auto auto 0;border:0}body.printing .receipt button{display:none}}
+:root{--accent:#711188;--line:#e4d4e7;color:#390f3e;background:#fdf8ef}
+body[data-page=pos]{--accent:#0877b2}
+header{background:#fffaf5}
+h1,h2,h3{letter-spacing:-.025em}
+h1{margin: .4em 0}
+button,.button{font-weight:650}
+.chooser{text-align:center;padding:clamp(1rem,6vw,4rem) 0 1rem}
+.chooser h1{font-size:clamp(2rem,5vw,4rem);margin-bottom:1.1em}
+.portal-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.15rem}
+.portal-card{display:flex;flex-direction:column;align-items:center;border:1px solid var(--line);background:#fffaf6;border-radius:20px;padding:1.5rem}
+.portal-card p{flex:1}.portal-card .button{min-width:9rem}
+.portal-art{display:block;width:220px;max-width:100%;height:157px;margin-bottom:.65rem;background-image:url(media/portal-art.png);background-repeat:no-repeat;background-color:#fffaf6;background-blend-mode:multiply}
+.art-admin{background-position:-78px -440px}.art-vendor{background-position:-383px -440px}.art-user{background-position:-690px -440px}
+.demo-label{color:#65576c;text-align:center;margin:1rem 0}
+.dashboard{display:grid;grid-template-columns:185px minmax(0,1fr);gap:1.25rem;padding-top:1rem}
+.dashboard>nav{background:#461155;display:flex;align-content:start;align-items:stretch;flex-direction:column;margin:0;padding:.85rem;border-radius:14px}
+.dashboard>nav button{color:white;background:transparent;border-color:transparent;text-align:left}
+.dashboard>nav button[aria-current="true"]{background:#81319a;box-shadow:none}
+.dashboard>div{min-width:0}
+.dashboard-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}
+.dashboard .grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+.dashboard .grid .panel{background:#f5e8fb}
+.metric{font-size:clamp(1.2rem,3vw,2rem)}
+.store-hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);background:#faebda;align-items:stretch;border-radius:18px;overflow:hidden;margin:1rem 0}
+.store-hero>div:first-child{padding:clamp(1rem,4vw,3rem)}
+.store-hero h1{font-size:clamp(2rem,5vw,3.7rem);max-width:13ch}
+.hero-art{min-height:240px;background:url(media/grocery-art.png) 35% 54% / 300% auto no-repeat;background-color:#e2c8a8}
+.grocery-asset{display:block;width:130px;max-width:100%;height:92px;margin:auto;background:url(media/grocery-art.png) no-repeat}
+.grocery-rice{background-position:-1062px -386px}.grocery-milk{background-position:-1217px -386px}
+.grocery-tea{background-position:-1062px -600px}.grocery-sugar{background-position:-1217px -600px}
+.catalog .product{padding:.75rem}.catalog .art{background:#faf0e7;overflow:hidden}
+details summary{cursor:pointer;padding:.45rem 0}.line button{min-height:38px}
+body[data-page=pos] header{background:#101b43;color:white}
+body[data-page=pos] header a{color:white}
+@media(max-width:900px){.dashboard .grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:760px){
+  .portal-grid,.dashboard,.dashboard-pair,.store-hero{grid-template-columns:1fr}
+  .portal-card{padding:1rem}.portal-art{margin-bottom:0}
+  .dashboard>nav{flex-direction:row;align-items:center;position:sticky;top:0;z-index:1}
+  .dashboard>nav button{text-align:center;padding:.4rem .55rem}
+  .catalog{grid-template-columns:repeat(2,minmax(0,1fr));gap:.65rem}
+  .hero-art{min-height:150px;background-position:35% 52%}
+  .store-hero h1{margin-top:0}
+}
+.mobile-cart{display:none}
+@media(max-width:760px){
+ .shop-shell{padding-bottom:3rem}
+ .shop-shell>nav{position:fixed;z-index:2;inset:auto 0 0;margin:0;padding:.6rem .5rem;background:#fffaf5;border-top:1px solid var(--line);gap:.35rem}
+ .shop-shell>nav button{font-size:.88rem;padding:.4rem}
+ .mobile-cart{display:block;position:sticky;bottom:.6rem;width:max-content;margin-left:auto}
+}
+
+/* BaishakheeMarket brand palette */
+:root {
+  --accent: #6d0457;
+  --line: #e6d9d2;
+  --market-outline: #e4cfd3;
+  --market-card-edge: #f6e9df;
+  --market-background: #fef8ee;
+  --market-ink: #420037;
+  color: var(--market-ink);
+  background: var(--market-background);
+}
+body[data-page=pos] { --accent: #6d0457; }
+header, .panel, .product, .portal-card { background-color: var(--market-background); }
+.brand, h1, h2, h3 { color: var(--market-ink); }
+.panel, .product { border-color: var(--market-card-edge); }
+input, select, textarea { border-color: var(--market-outline); }
+.pill, .product .art { background: #f8eeee; color: var(--market-ink); }
+:focus-visible { outline-color: #8c2c9a; }
+body[data-page=pos] header, .dashboard>nav { background: #420037; }
+.dashboard>nav button[aria-current="true"] { background: #8c2c9a; }
+.dashboard .grid .panel { background: #f8eeee; }
+.store-hero, .catalog .art { background-color: #faf0e8; }
+form[data-action=order] button { background: #630260; }
